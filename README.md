@@ -1,2 +1,2 @@
 # DPAF-Net
-DPAF-Net is a personality-aware multimodal sentiment analysis framework that learns implicit personality-related representations without personality annotations to coordinate structural enhancement, dynamic cross-modal interaction, and adaptive decision fusion, enabling sentiment prediction to adapt to diverse emotional expression patterns.
+DPAF-Net is a personality-aware multimodal sentiment analysis framework that captures individual differences in emotional expression. It learns implicit personality-related representations without additional personality annotations and uses them to dynamically refine feature relationships, guide cross-modal interactions, and adaptively integrate multimodal information for sentiment prediction.
